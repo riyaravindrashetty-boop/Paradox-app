@@ -1,12 +1,12 @@
 import { ClassicFloralProduct, JournalArticle, Product } from '../types';
 
 export const ASSETS = {
-  wordmark: '/assets/aistudio/PAIRADOX_wordmark_261cb884.png',
-  doxySwirl: '/assets/aistudio/P_logo_02cde1b5.png',
-  pInk: '/assets/aistudio/P_logo_02cde1b5.png',
-  mithaiEditorial: '/src/assets/images/mithai_editorial_showcase_1796804659899.jpg',
-  mithaiPackaging: '/assets/aistudio/mithai_packaging.jpg',
-  floralsPackaging: '/assets/aistudio/florals_packaging.jpg',
+  wordmark: '/assets/optimized/PAIRADOX_wordmark_261cb884.webp',
+  doxySwirl: '/assets/optimized/P_logo_02cde1b5.webp',
+  pInk: '/assets/optimized/P_logo_02cde1b5.webp',
+  mithaiEditorial: '/assets/optimized/mithai_editorial.webp',
+  mithaiPackaging: '/assets/optimized/mithai_packaging.webp',
+  floralsPackaging: '/assets/optimized/florals_packaging.webp',
 };
 
 export const PRODUCTS: Product[] = [
@@ -17,7 +17,7 @@ export const PRODUCTS: Product[] = [
     price: 3999,
     label: '₹3,999',
     bg: 'bg-teal',
-    img: '/assets/aistudio/Pista_Barfi_Sneaker_b4ad8f4e.jpg',
+    img: '/assets/optimized/Pista_Barfi_Sneaker_b4ad8f4e.webp',
     description:
       'Pastel floral patchwork meets pistachio, lilac, and peach panels on a chunky cream sneaker. Built for café hops, gallery laps, and daily miles.',
     comfortNote: 'Cloud-soft memory foam insole, breathable cotton lining, and featherlight EVA sole.',
@@ -32,7 +32,7 @@ export const PRODUCTS: Product[] = [
     price: 2499,
     label: '₹2,499',
     bg: 'bg-butter-yellow',
-    img: '/assets/aistudio/Kaju_Katli_Slide_b6c39ba5.jpg',
+    img: '/assets/optimized/Kaju_Katli_Slide_b6c39ba5.webp',
     description:
       'Cushioned peach-rose slides topped with pink daisy threadwork and warm metallic embroidery. Effortless slip-on ease for sunny afternoons.',
     comfortNote: 'Contoured padded footbed that moulds gently to your arch from day one.',
@@ -47,7 +47,7 @@ export const PRODUCTS: Product[] = [
     price: 3499,
     label: '₹3,499',
     bg: 'bg-pink',
-    img: '/assets/aistudio/Pista_Glass-Block_Slide_aeb4fc8c.jpg',
+    img: '/assets/optimized/Pista_Glass-Block_Slide_aeb4fc8c.webp',
     description:
       'Sculpted translucent crystal heel meets a pistachio-green strap embroidered with pink daisies and blush footbed comfort.',
     comfortNote: 'Wide-base sculptural block heel with cushioned blush metallic insole.',
@@ -62,7 +62,7 @@ export const PRODUCTS: Product[] = [
     price: 2999,
     label: '₹2,999',
     bg: 'bg-lilac',
-    img: '/assets/aistudio/Kaju_Katli_Pointed_Mule_005e6dcd.jpg',
+    img: '/assets/optimized/Kaju_Katli_Pointed_Mule_005e6dcd.webp',
     description:
       'Sharp pointed mule featuring silver-and-pink diamond patchwork with botanical embroidery and a floral-wrapped block heel.',
     comfortNote: 'Roomy almond-point toe box and cushioned blush insole for effortless sliding.',
@@ -77,7 +77,7 @@ export const PRODUCTS: Product[] = [
     price: 2499,
     label: '₹2,499',
     bg: 'bg-peach',
-    img: '/assets/aistudio/Rose_Barfi_Ballet_Flat_510c8e62.jpg',
+    img: '/assets/optimized/Rose_Barfi_Ballet_Flat_510c8e62.webp',
     description:
       'Soft lavender-rose satin-sheen ballet flat dotted with delicate cream and gold floral embroidery. Sweet mithai nostalgia for your feet.',
     comfortNote: 'Flexible anti-slip sole and plush cushioned lining for all-day ease.',
@@ -92,7 +92,7 @@ export const PRODUCTS: Product[] = [
     price: 2799,
     label: '₹2,799',
     bg: 'bg-sky-blue',
-    img: '/assets/aistudio/Jalebi_Mary_Jane_9897ec4d.jpg',
+    img: '/assets/optimized/Jalebi_Mary_Jane_9897ec4d.webp',
     description:
       'Coral-peach leather Mary Jane flat bursting with multi-hued floral embroidery and a gold buckled strap. Cushioned footbed built for everyday movement.',
     comfortNote: 'Cushioned footbeds, adjustable buckle strap, everyday wearability.',
@@ -107,7 +107,7 @@ export const PRODUCTS: Product[] = [
     price: 3799,
     label: '₹3,799',
     bg: 'bg-candy-pink',
-    img: '/assets/aistudio/Powder_Blue_Block_Heel_827164bb.jpg',
+    img: '/assets/optimized/Powder_Blue_Block_Heel_827164bb.webp',
     description:
       'Serene sky-and-powder blue ankle-strap sandal adorned with pink and butter-yellow floral embroidery on a clear glass block heel.',
     comfortNote: 'Ergonomic balanced crystal heel with buckled ankle support and cushioned footbed.',
@@ -122,7 +122,7 @@ export const PRODUCTS: Product[] = [
     price: 2999,
     label: '₹2,999',
     bg: 'bg-light-butter',
-    img: '/assets/aistudio/Jalebi_Loafer_eda9b87f.jpg',
+    img: '/assets/optimized/Jalebi_Loafer_eda9b87f.webp',
     description:
       'Warm coral-peach horsebit loafer embroidered with petite white and pink daisies. Smart enough for meetings, joyful enough for midnight chai.',
     comfortNote: 'Zero-break-in heel collar and supple cushioned sockliner.',
@@ -137,37 +137,37 @@ export const CLASSIC_FLORALS: ClassicFloralProduct[] = [
     slug: 'garden-party-sneaker',
     name: 'Garden Party Sneaker',
     bg: 'bg-butter-yellow',
-    img: '/assets/aistudio/Garden_Party_Sneaker_f9ef59c4.jpg',
+    img: '/assets/optimized/Garden_Party_Sneaker_f9ef59c4.webp',
   },
   {
     slug: 'daisy-slide',
     name: 'Daisy Slide',
     bg: 'bg-teal',
-    img: '/assets/aistudio/Daisy_Slide_d37a06aa.jpg',
+    img: '/assets/optimized/Daisy_Slide_d37a06aa.webp',
   },
   {
     slug: 'petal-block-mule',
     name: 'Petal Block Mule',
     bg: 'bg-lilac',
-    img: '/assets/aistudio/Petal_Block_Mule_6c59304d.jpg',
+    img: '/assets/optimized/Petal_Block_Mule_6c59304d.webp',
   },
   {
     slug: 'paisley-flat',
     name: 'Paisley Flat',
     bg: 'bg-pink',
-    img: '/assets/aistudio/Paisley_Flat_e7279e8e.jpg',
+    img: '/assets/optimized/Paisley_Flat_e7279e8e.webp',
   },
   {
     slug: 'bloom-loafer',
     name: 'Bloom Loafer',
     bg: 'bg-sky-blue',
-    img: '/assets/aistudio/Bloom_Loafer_2a0aff2c.jpg',
+    img: '/assets/optimized/Bloom_Loafer_2a0aff2c.webp',
   },
   {
     slug: 'marigold-slingback',
     name: 'Marigold Slingback',
     bg: 'bg-peach',
-    img: '/assets/aistudio/Marigold_Slingback_c0a959ce.jpg',
+    img: '/assets/optimized/Marigold_Slingback_c0a959ce.webp',
   },
 ];
 
@@ -177,7 +177,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     tag: 'Story',
     tagBg: 'bg-butter-yellow',
     title: 'Why we put mithai on a shoe',
-    img: '/src/assets/images/mithai_editorial_showcase_1796804659899.jpg',
+    img: '/assets/optimized/mithai_editorial.webp',
     paragraphs: [
       "Every Pairadox collection starts with a question: what would look wrong together, but feel right? For our first drop the answer was Indian sweets. Pista barfi, rose barfi, jalebi and kaju katli became the palette: blush, lilac, pistachio, peach and powder blue, stitched by hand with floral embroidery.",
       "It also shaped our launch. We opened as a mithai stall: shoes under glass cloches, a ‘today's specials’ board and staff in halwai aprons.",

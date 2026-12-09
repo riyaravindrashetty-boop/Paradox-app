@@ -77,6 +77,7 @@ export function HomeScreen() {
                 alt={heroShoe.name}
                 className="w-full h-full object-cover transition-transform duration-200 group-hover:scale-105"
                 fallbackLabel={heroShoe.name}
+                priority
               />
             </button>
             <button
@@ -89,6 +90,7 @@ export function HomeScreen() {
                 alt={secondShoe.name}
                 className="w-full h-full object-cover transition-transform duration-200 group-hover:scale-105"
                 fallbackLabel={secondShoe.name}
+                priority
               />
             </button>
           </div>

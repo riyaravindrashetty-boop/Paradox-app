@@ -9,11 +9,13 @@ export function SafeImage({
   alt,
   className = '',
   fallbackLabel,
+  priority = false,
 }: {
   src: string;
   alt: string;
   className?: string;
   fallbackLabel?: string;
+  priority?: boolean;
 }) {
   const [failed, setFailed] = useState(false);
 
@@ -42,6 +44,9 @@ export function SafeImage({
     <img
       src={src}
       alt={alt}
+      loading={priority ? 'eager' : 'lazy'}
+      decoding={priority ? 'sync' : 'async'}
+      fetchPriority={priority ? 'high' : 'auto'}
       referrerPolicy="no-referrer"
       onError={() => setFailed(true)}
       className={className}
@@ -200,6 +205,7 @@ export function MainHeader({
             alt="PAIRADOX"
             className="h-8 w-auto object-contain"
             fallbackLabel="PAIRADOX"
+            priority
           />
         </button>
 
@@ -309,6 +315,7 @@ export function DoxyFab({ aboveTabBar = true }: { aboveTabBar?: boolean }) {
           alt="Doxy"
           className="w-9 h-9 object-contain"
           fallbackLabel="?"
+          priority
         />
       </button>
     </div>
